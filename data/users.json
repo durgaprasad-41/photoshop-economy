@@ -1,0 +1,10 @@
+[
+  {
+    "id": "fd7ce1d4-ca35-45aa-96e5-f859224f384f",
+    "name": "Durgaprasad",
+    "email": "durgaprasadkalavalapalli756@gmail.com",
+    "passwordHash": "f2fdb37782343e3c20a0b8f5592a67404bcf68ef8b3db03dcfa3b6816af094cb",
+    "isAdmin": true,
+    "createdAt": "2026-03-13T08:58:28.394Z"
+  }
+]

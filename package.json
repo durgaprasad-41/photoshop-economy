@@ -1,0 +1,14 @@
+{
+  "name": "photocopy-economy",
+  "version": "1.0.0",
+  "description": "Campus knowledge marketplace for notes, papers, and lab resources",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mongodb": "^6.21.0"
+  }
+}

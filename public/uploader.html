@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusShare - Uploader Portal</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="portal-page">
+    <div class="portal-shell">
+      <header class="home-nav-wrap">
+        <nav class="home-nav">
+          <a class="brand" href="/">
+            <span class="brand-icon">CS</span>
+            <span>CampusShare</span>
+          </a>
+          <div class="nav-links">
+            <a href="/access.html">Browse</a>
+            <a href="/uploader.html">Upload</a>
+            <a href="/access.html">Leaderboard</a>
+          </div>
+          <div class="nav-actions">
+            <a class="text-link" href="/access.html">Student Portal</a>
+            <a class="dark-btn" href="/">Home</a>
+          </div>
+        </nav>
+      </header>
+
+      <main class="portal-main">
+        <section class="portal-hero">
+          <p class="eyebrow">Contributor Workspace</p>
+          <h1>Share Notes and Build Reputation</h1>
+          <p>Upload resources in under 60 seconds and help juniors prepare better.</p>
+        </section>
+
+        <section class="panel">
+          <h2>Upload Resource</h2>
+          <p>Add clean metadata so students can discover your upload quickly.</p>
+          <form id="uploadForm">
+            <div class="grid">
+              <label>Title <input required name="title" /></label>
+              <label>
+                College
+                <input required name="college" list="collegeList" placeholder="Select or type college name" />
+                <datalist id="collegeList">
+                  <option value="IIT Hyderabad">IIT Hyderabad</option>
+                  <option value="NIT Warangal">NIT Warangal</option>
+                  <option value="IIIT Hyderabad">IIIT Hyderabad</option>
+                  <option value="JNTUH College of Engineering Hyderabad">JNTUH College of Engineering Hyderabad</option>
+                  <option value="Osmania University College of Engineering">Osmania University College of Engineering</option>
+                  <option value="University College of Engineering Kakatiya University">University College of Engineering Kakatiya University</option>
+                  <option value="CBIT Hyderabad">CBIT Hyderabad</option>
+                  <option value="VNR VJIET Hyderabad">VNR VJIET Hyderabad</option>
+                  <option value="Vasavi College of Engineering">Vasavi College of Engineering</option>
+                  <option value="Mahatma Gandhi Institute of Technology">Mahatma Gandhi Institute of Technology</option>
+                  <option value="Gokaraju Rangaraju Institute of Engineering and Technology">Gokaraju Rangaraju Institute of Engineering and Technology</option>
+                  <option value="CVR College of Engineering">CVR College of Engineering</option>
+                  <option value="Sreenidhi Institute of Science and Technology">Sreenidhi Institute of Science and Technology</option>
+                  <option value="Keshav Memorial Institute of Technology">Keshav Memorial Institute of Technology</option>
+                  <option value="Institute of Aeronautical Engineering">Institute of Aeronautical Engineering</option>
+                  <option value="Anurag University">Anurag University</option>
+                  <option value="Anurag Engineering College">Anurag Engineering College</option>
+                  <option value="MLR Institute of Technology">MLR Institute of Technology</option>
+                  <option value="CMR Institute of Technology Hyderabad">CMR Institute of Technology Hyderabad</option>
+                  <option value="CMR College of Engineering and Technology">CMR College of Engineering and Technology</option>
+                  <option value="Vardhaman College of Engineering">Vardhaman College of Engineering</option>
+                  <option value="Malla Reddy Engineering College">Malla Reddy Engineering College</option>
+                  <option value="Malla Reddy Institute of Technology and Science">Malla Reddy Institute of Technology and Science</option>
+                  <option value="Malla Reddy Engineering College for Women">Malla Reddy Engineering College for Women</option>
+                  <option value="B V Raju Institute of Technology Narsapur">B V Raju Institute of Technology Narsapur</option>
+                  <option value="BVRIT Hyderabad College of Engineering for Women">BVRIT Hyderabad College of Engineering for Women</option>
+                  <option value="JNTUH University College of Engineering Sultanpur">JNTUH University College of Engineering Sultanpur</option>
+                  <option value="JNTUH University College of Engineering Jagtial">JNTUH University College of Engineering Jagtial</option>
+                  <option value="JNTUH University College of Engineering Manthani">JNTUH University College of Engineering Manthani</option>
+                  <option value="GNITS Hyderabad">GNITS Hyderabad</option>
+                  <option value="Muffakham Jah College of Engineering and Technology">Muffakham Jah College of Engineering and Technology</option>
+                  <option value="Nawab Shah Alam Khan College of Engineering and Technology">Nawab Shah Alam Khan College of Engineering and Technology</option>
+                  <option value="Methodist College of Engineering and Technology">Methodist College of Engineering and Technology</option>
+                  <option value="Deccan College of Engineering and Technology">Deccan College of Engineering and Technology</option>
+                  <option value="Lords Institute of Engineering and Technology">Lords Institute of Engineering and Technology</option>
+                  <option value="Matrusri Engineering College">Matrusri Engineering College</option>
+                  <option value="Bhoj Reddy Engineering College for Women">Bhoj Reddy Engineering College for Women</option>
+                  <option value="TKR College of Engineering and Technology">TKR College of Engineering and Technology</option>
+                  <option value="ACE Engineering College">ACE Engineering College</option>
+                  <option value="St Martins Engineering College">St Martins Engineering College</option>
+                  <option value="St Peters Engineering College">St Peters Engineering College</option>
+                  <option value="Sreyas Institute of Engineering and Technology">Sreyas Institute of Engineering and Technology</option>
+                  <option value="Vidya Jyothi Institute of Technology">Vidya Jyothi Institute of Technology</option>
+                  <option value="Sphoorthy Engineering College">Sphoorthy Engineering College</option>
+                  <option value="Scient Institute of Technology">Scient Institute of Technology</option>
+                  <option value="Maturi Venkata Subba Rao Engineering College">Maturi Venkata Subba Rao Engineering College</option>
+                  <option value="Geethanjali College of Engineering and Technology">Geethanjali College of Engineering and Technology</option>
+                  <option value="AAR Mahaveer Engineering College">AAR Mahaveer Engineering College</option>
+                  <option value="Mahaveer Institute of Science and Technology">Mahaveer Institute of Science and Technology</option>
+                  <option value="SR University Warangal">SR University Warangal</option>
+                  <option value="KL University Hyderabad Campus">KL University Hyderabad Campus</option>
+                </datalist>
+              </label>
+              <label>
+                Branch
+                <select required name="branch">
+                  <option value="">Select Branch</option>
+                  <option value="CSE">CSE</option>
+                  <option value="CSE (AI & ML)">CSE (AI & ML)</option>
+                  <option value="CSE (Data Science)">CSE (Data Science)</option>
+                  <option value="CSE (Cyber Security)">CSE (Cyber Security)</option>
+                  <option value="AI & DS">AI & DS</option>
+                  <option value="AIML">AIML</option>
+                  <option value="ECE">ECE</option>
+                  <option value="EEE">EEE</option>
+                  <option value="MECH">MECH</option>
+                  <option value="CIVIL">CIVIL</option>
+                  <option value="IT">IT</option>
+                  <option value="CSM">CSM</option>
+                  <option value="CSO">CSO</option>
+                  <option value="CSC">CSC</option>
+                  <option value="CSD">CSD</option>
+                  <option value="CHEMICAL">CHEMICAL</option>
+                  <option value="BIOTECH">BIOTECH</option>
+                  <option value="AERONAUTICAL">AERONAUTICAL</option>
+                  <option value="AUTOMOBILE">AUTOMOBILE</option>
+                  <option value="MINING">MINING</option>
+                  <option value="METALLURGY">METALLURGY</option>
+                </select>
+              </label>
+              <label>
+                Semester
+                <select required name="semester">
+                  <option value="">Select Semester</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8">8</option>
+                </select>
+              </label>
+              <label>Subject <input required name="subject" placeholder="Data Structures" /></label>
+              <label>
+                Resource Type
+                <select required name="resourceType">
+                  <option value="Question Paper">Question Paper</option>
+                  <option value="Notes">Notes</option>
+                  <option value="Lab Record">Lab Record</option>
+                  <option value="Assignment">Assignment</option>
+                  <option value="Project Report">Project Report</option>
+                </select>
+              </label>
+              <label>
+                Exam Year
+                <select required name="examYear">
+                  <option value="">Select Year</option>
+                  <option value="2019">2019</option>
+                  <option value="2020">2020</option>
+                  <option value="2021">2021</option>
+                  <option value="2022">2022</option>
+                  <option value="2023">2023</option>
+                  <option value="2024">2024</option>
+                  <option value="2025">2025</option>
+                  <option value="2026">2026</option>
+                  <option value="2027">2027</option>
+                  <option value="2028">2028</option>
+                  <option value="2029">2029</option>
+                  <option value="2030">2030</option>
+                </select>
+              </label>
+              <label>Uploader Name <input name="uploaderName" placeholder="Your name" /></label>
+            </div>
+            <label>Description <textarea name="description" rows="3"></textarea></label>
+            <label>Attach PDF File <input type="file" name="file" accept="application/pdf,.pdf" required /></label>
+            <div class="hero-actions portal-actions">
+              <button type="submit">Publish Resource</button>
+              <a class="light-btn" href="/access.html">View in Student Portal</a>
+            </div>
+            <p id="uploadMsg" class="message"></p>
+          </form>
+        </section>
+      </main>
+
+      <footer class="portal-footer">
+        <p>Share once. Help every next batch.</p>
+      </footer>
+    </div>
+    <script src="/uploader.js"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusShare - Sign In</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="portal-page">
+    <div class="portal-shell">
+      <header class="home-nav-wrap">
+        <nav class="home-nav">
+          <a class="brand" href="/">
+            <span class="brand-icon">CS</span>
+            <span>CampusShare</span>
+          </a>
+          <div class="nav-links"></div>
+          <div class="nav-actions">
+            <a class="text-link" href="/signup.html">Sign Up</a>
+            <a class="dark-btn" href="/">Home</a>
+          </div>
+        </nav>
+      </header>
+
+      <main class="portal-main">
+        <section class="auth-card">
+          <h1>Sign In</h1>
+          <p>Use your account to access upload and moderation features.</p>
+          <form id="signinForm" class="auth-form">
+            <label>Email <input type="email" name="email" required /></label>
+            <label>Password <input type="password" name="password" required /></label>
+            <button type="submit">Sign In</button>
+            <p id="authMsg" class="message"></p>
+          </form>
+          <p class="auth-note">New user? <a href="/signup.html">Create an account</a></p>
+        </section>
+      </main>
+    </div>
+    <script src="/auth.js"></script>
+  </body>
+</html>
